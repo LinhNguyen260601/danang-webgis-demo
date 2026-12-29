@@ -1,0 +1,238 @@
+{
+  "type": "FeatureCollection",
+  "note": "Synthetic data for testing import: 5 valid features, 3 invalid ones.",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "mau-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2142,
+          16.0651
+        ]
+      },
+      "properties": {
+        "name": "Đèn hỏng đầu hẻm",
+        "category": "den-hong",
+        "status": "moi",
+        "area": "Hải Châu",
+        "reportedAt": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mau-02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2388,
+          16.0523
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà gần chợ",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Mỹ An",
+        "reportedAt": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mau-03",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.1905,
+            16.0585
+          ],
+          [
+            108.1985,
+            16.0605
+          ],
+          [
+            108.2065,
+            16.0612
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Đoạn đường ngập",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mau-04",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.214,
+              16.003
+            ],
+            [
+              108.23,
+              16.003
+            ],
+            [
+              108.23,
+              16.015
+            ],
+            [
+              108.214,
+              16.015
+            ],
+            [
+              108.214,
+              16.003
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Khu ngập sau mưa",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mau-05",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.2,
+              16.028
+            ],
+            [
+              108.22,
+              16.028
+            ],
+            [
+              108.22,
+              16.043999999999997
+            ],
+            [
+              108.2,
+              16.043999999999997
+            ],
+            [
+              108.2,
+              16.028
+            ]
+          ],
+          [
+            [
+              108.206,
+              16.033
+            ],
+            [
+              108.21300000000001,
+              16.033
+            ],
+            [
+              108.21300000000001,
+              16.039
+            ],
+            [
+              108.206,
+              16.039
+            ],
+            [
+              108.206,
+              16.033
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Khu mất đèn, trừ công viên ở giữa",
+        "category": "den-hong",
+        "status": "moi",
+        "area": "Hải Châu",
+        "reportedAt": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "loi-vong-ho",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.15,
+              16.05
+            ],
+            [
+              108.16000000000001,
+              16.05
+            ],
+            [
+              108.16000000000001,
+              16.060000000000002
+            ],
+            [
+              108.15,
+              16.060000000000002
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Vòng chưa khép kín",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "loi-dao-toa-do",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0544,
+          108.2022
+        ]
+      },
+      "properties": {
+        "name": "Toạ độ bị đảo",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Hải Châu",
+        "reportedAt": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mau-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.22,
+          16.06
+        ]
+      },
+      "properties": {
+        "name": "Trùng id với đối tượng đầu",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Hải Châu",
+        "reportedAt": "2026-12-20"
+      }
+    }
+  ]
+}

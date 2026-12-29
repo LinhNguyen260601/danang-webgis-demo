@@ -1,0 +1,3606 @@
+{
+  "type": "FeatureCollection",
+  "note": "Synthetic data generated for this demo. Not real reports.",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "report-001",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.23351,
+          16.065245
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 001",
+        "category": "ngap",
+        "status": "moi",
+        "area": "An Hải",
+        "reportedAt": "2026-10-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-002",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.225657,
+          16.011004
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 002",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-11-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-003",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.235467,
+          16.069849
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 003",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "An Hải",
+        "reportedAt": "2026-12-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-004",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.241168,
+          16.047004
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 004",
+        "category": "ngap",
+        "status": "da-xong",
+        "area": "Mỹ An",
+        "reportedAt": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-005",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.151363,
+          16.069174
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 005",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-10-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-006",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.243654,
+          16.043792
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 006",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Mỹ An",
+        "reportedAt": "2026-10-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-007",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.233098,
+          16.070642
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 007",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "An Hải",
+        "reportedAt": "2026-11-24"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-008",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.242293,
+          16.044965
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 008",
+        "category": "den-hong",
+        "status": "moi",
+        "area": "Mỹ An",
+        "reportedAt": "2026-12-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-009",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.224164,
+          16.014411
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 009",
+        "category": "ngap",
+        "status": "da-xong",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-11-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-010",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.145985,
+          16.066473
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 010",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-12-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-011",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.227629,
+          16.008857
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 011",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-10-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-012",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.191373,
+          16.063838
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 012",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-10-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-013",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.239043,
+          16.06714
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 013",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "An Hải",
+        "reportedAt": "2026-10-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-014",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.152758,
+          16.072487
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 014",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-11-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-015",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.22239,
+          16.058626
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 015",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "Hải Châu",
+        "reportedAt": "2026-10-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-016",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.146645,
+          16.066329
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 016",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-10-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-017",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.223843,
+          16.014888
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 017",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-11-09"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-018",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.150349,
+          16.068413
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 018",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-12-08"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-019",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.191612,
+          16.067467
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 019",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-10-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-020",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.241779,
+          16.04701
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 020",
+        "category": "den-hong",
+        "status": "moi",
+        "area": "Mỹ An",
+        "reportedAt": "2026-10-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-021",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.150442,
+          16.066144
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 021",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-12-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-022",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.14746,
+          16.070228
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 022",
+        "category": "den-hong",
+        "status": "moi",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-11-08"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-023",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.188554,
+          16.065586
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 023",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-12-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-024",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.153357,
+          16.067973
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 024",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-12-12"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-025",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.215405,
+          16.059301
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 025",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Hải Châu",
+        "reportedAt": "2026-12-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.234628,
+          16.064681
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 026",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "An Hải",
+        "reportedAt": "2026-11-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-027",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.23938,
+          16.071222
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 027",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "An Hải",
+        "reportedAt": "2026-11-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-028",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.235342,
+          16.069695
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 028",
+        "category": "ngap",
+        "status": "moi",
+        "area": "An Hải",
+        "reportedAt": "2026-11-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-029",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.236298,
+          16.070329
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 029",
+        "category": "ngap",
+        "status": "da-xong",
+        "area": "An Hải",
+        "reportedAt": "2026-11-25"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-030",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.188621,
+          16.064318
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 030",
+        "category": "ngap",
+        "status": "da-xong",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-12-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-031",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.219032,
+          16.012317
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 031",
+        "category": "ngap",
+        "status": "da-xong",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-11-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-032",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.183822,
+          16.067472
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 032",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-12-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-033",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.226089,
+          16.015566
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 033",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-10-28"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-034",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.216237,
+          16.060687
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 034",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Hải Châu",
+        "reportedAt": "2026-11-24"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-035",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.240066,
+          16.069423
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 035",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "An Hải",
+        "reportedAt": "2026-10-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-036",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.233146,
+          16.066978
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 036",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "An Hải",
+        "reportedAt": "2026-12-08"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-037",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.236467,
+          16.066162
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 037",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "An Hải",
+        "reportedAt": "2026-12-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-038",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.241163,
+          16.041144
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 038",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Mỹ An",
+        "reportedAt": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-039",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.224463,
+          16.009772
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 039",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-11-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-040",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.245111,
+          16.043824
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 040",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Mỹ An",
+        "reportedAt": "2026-10-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-041",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.222852,
+          16.009997
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 041",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-10-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-042",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.188926,
+          16.062711
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 042",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-12-15"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-043",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.150349,
+          16.060562
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 043",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-10-28"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-044",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.218836,
+          16.01559
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 044",
+        "category": "den-hong",
+        "status": "moi",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-11-24"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-045",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.14816,
+          16.064607
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 045",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-11-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-046",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.213266,
+          16.056488
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 046",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Hải Châu",
+        "reportedAt": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-047",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.241015,
+          16.066063
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 047",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "An Hải",
+        "reportedAt": "2026-11-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-048",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.159612,
+          16.06656
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 048",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-11-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-049",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.189408,
+          16.068256
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 049",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-10-09"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-050",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.147833,
+          16.06232
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 050",
+        "category": "den-hong",
+        "status": "moi",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-10-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-051",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.243267,
+          16.041148
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 051",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Mỹ An",
+        "reportedAt": "2026-11-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-052",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.148388,
+          16.068303
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 052",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-10-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-053",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.242478,
+          16.045603
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 053",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Mỹ An",
+        "reportedAt": "2026-11-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-054",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.184139,
+          16.062021
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 054",
+        "category": "ngap",
+        "status": "da-xong",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-10-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-055",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.243009,
+          16.046223
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 055",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Mỹ An",
+        "reportedAt": "2026-12-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-056",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.222573,
+          16.008074
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 056",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-12-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-057",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.225248,
+          16.015105
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 057",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-10-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-058",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.215552,
+          16.066162
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 058",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Hải Châu",
+        "reportedAt": "2026-11-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-059",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.232929,
+          16.071051
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 059",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "An Hải",
+        "reportedAt": "2026-11-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-060",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.23332,
+          16.069849
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 060",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "An Hải",
+        "reportedAt": "2026-10-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-061",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.232177,
+          16.070301
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 061",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "An Hải",
+        "reportedAt": "2026-12-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-062",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.145685,
+          16.065516
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 062",
+        "category": "den-hong",
+        "status": "moi",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-11-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-063",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.219236,
+          16.015289
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 063",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-10-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-064",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.234803,
+          16.067093
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 064",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "An Hải",
+        "reportedAt": "2026-12-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-065",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.225676,
+          16.011271
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 065",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-11-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-066",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.190617,
+          16.068459
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 066",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-10-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-067",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.156653,
+          16.066296
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 067",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-10-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-068",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.22104,
+          16.063971
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 068",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "Hải Châu",
+        "reportedAt": "2026-12-15"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-069",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.217241,
+          16.061359
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 069",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "Hải Châu",
+        "reportedAt": "2026-11-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-070",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.220222,
+          16.016767
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 070",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-11-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-071",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.216805,
+          16.01127
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 071",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-11-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-072",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.216104,
+          16.007002
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 072",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-10-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-073",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.238705,
+          16.044627
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 073",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "Mỹ An",
+        "reportedAt": "2026-10-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-074",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.219236,
+          16.062931
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 074",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Hải Châu",
+        "reportedAt": "2026-11-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-075",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.218739,
+          16.057997
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 075",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "Hải Châu",
+        "reportedAt": "2026-12-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-076",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.221702,
+          16.005705
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 076",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-12-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-077",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.18794,
+          16.07083
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 077",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-10-25"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-078",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.150426,
+          16.069122
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 078",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-12-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-079",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.153624,
+          16.068876
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 079",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-11-08"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-080",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.236657,
+          16.071254
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 080",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "An Hải",
+        "reportedAt": "2026-11-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-081",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.234986,
+          16.066471
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 081",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "An Hải",
+        "reportedAt": "2026-11-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-082",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.155426,
+          16.069719
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 082",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-10-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-083",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.215016,
+          16.060774
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 083",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Hải Châu",
+        "reportedAt": "2026-12-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-084",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.216061,
+          16.053883
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 084",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Hải Châu",
+        "reportedAt": "2026-11-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-085",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.222039,
+          16.005156
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 085",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-11-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-086",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.237946,
+          16.046214
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 086",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Mỹ An",
+        "reportedAt": "2026-11-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-087",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.216339,
+          16.012499
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 087",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-088",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.22345,
+          16.015149
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 088",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-12-12"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-089",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.235434,
+          16.06873
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 089",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "An Hải",
+        "reportedAt": "2026-10-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-090",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.185599,
+          16.06242
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 090",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-12-08"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-091",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.147119,
+          16.064726
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 091",
+        "category": "ngap",
+        "status": "da-xong",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-11-28"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-092",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.233844,
+          16.068024
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 092",
+        "category": "ngap",
+        "status": "da-xong",
+        "area": "An Hải",
+        "reportedAt": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-093",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.155329,
+          16.070928
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 093",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-11-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-094",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.151164,
+          16.069421
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 094",
+        "category": "ngap",
+        "status": "da-xong",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-11-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-095",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.154723,
+          16.069125
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 095",
+        "category": "den-hong",
+        "status": "moi",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-11-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-096",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.190166,
+          16.069718
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 096",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-11-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-097",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.240735,
+          16.066674
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 097",
+        "category": "ngap",
+        "status": "moi",
+        "area": "An Hải",
+        "reportedAt": "2026-10-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-098",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.238695,
+          16.070355
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 098",
+        "category": "ngap",
+        "status": "moi",
+        "area": "An Hải",
+        "reportedAt": "2026-10-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-099",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.228138,
+          16.008048
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 099",
+        "category": "ngap",
+        "status": "da-xong",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-10-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-100",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.224217,
+          16.016623
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 100",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-12-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-101",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.239075,
+          16.046314
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 101",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Mỹ An",
+        "reportedAt": "2026-11-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-102",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.219309,
+          16.007388
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 102",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-103",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.222627,
+          16.013356
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 103",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-11-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-104",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.18851,
+          16.065009
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 104",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-10-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-105",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.21513,
+          16.011093
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 105",
+        "category": "ngap",
+        "status": "da-xong",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-11-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-106",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.218564,
+          16.014512
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 106",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-10-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-107",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.213293,
+          16.05566
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 107",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "Hải Châu",
+        "reportedAt": "2026-11-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-108",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.239603,
+          16.047667
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 108",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "Mỹ An",
+        "reportedAt": "2026-11-12"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-109",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.147825,
+          16.061782
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 109",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-10-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-110",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.217687,
+          16.065981
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 110",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Hải Châu",
+        "reportedAt": "2026-12-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-111",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.148742,
+          16.06971
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 111",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-12-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-112",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.225872,
+          16.004374
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 112",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-11-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-113",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.215076,
+          16.065448
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 113",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "Hải Châu",
+        "reportedAt": "2026-10-08"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-114",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.236834,
+          16.065959
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 114",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "An Hải",
+        "reportedAt": "2026-10-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-115",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.211683,
+          16.059793
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 115",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Hải Châu",
+        "reportedAt": "2026-11-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-116",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.185439,
+          16.06702
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 116",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-10-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-117",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.241049,
+          16.042989
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 117",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Mỹ An",
+        "reportedAt": "2026-10-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-118",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.152086,
+          16.060115
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 118",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-11-12"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-119",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.15266,
+          16.072776
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 119",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-12-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-120",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.218955,
+          16.008038
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 120",
+        "category": "den-hong",
+        "status": "moi",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-10-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-121",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.147027,
+          16.064172
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 121",
+        "category": "ngap",
+        "status": "da-xong",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-12-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-122",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.152062,
+          16.06637
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 122",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-11-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-123",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.215534,
+          16.060165
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 123",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Hải Châu",
+        "reportedAt": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-124",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.18346,
+          16.065162
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 124",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-11-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-125",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.191381,
+          16.067729
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 125",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-10-15"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-126",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.191237,
+          16.065851
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 126",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-11-15"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-127",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.190834,
+          16.066654
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 127",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-12-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-128",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.240426,
+          16.065969
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 128",
+        "category": "ngap",
+        "status": "da-xong",
+        "area": "An Hải",
+        "reportedAt": "2026-11-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-129",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.219631,
+          16.00405
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 129",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-11-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-130",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.221983,
+          16.059389
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 130",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Hải Châu",
+        "reportedAt": "2026-10-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-131",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.218915,
+          16.011291
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 131",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-10-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-132",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.235158,
+          16.071236
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 132",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "An Hải",
+        "reportedAt": "2026-10-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-133",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.147066,
+          16.068951
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 133",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-10-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-134",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.240494,
+          16.069884
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 134",
+        "category": "ngap",
+        "status": "moi",
+        "area": "An Hải",
+        "reportedAt": "2026-11-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-135",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.226756,
+          16.012521
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 135",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-11-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-136",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.154043,
+          16.061875
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 136",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-10-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-137",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.244918,
+          16.04508
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 137",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Mỹ An",
+        "reportedAt": "2026-10-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-138",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.239191,
+          16.043094
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 138",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Mỹ An",
+        "reportedAt": "2026-11-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-139",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.243441,
+          16.04319
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 139",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "Mỹ An",
+        "reportedAt": "2026-12-08"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-140",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.238946,
+          16.068192
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 140",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "An Hải",
+        "reportedAt": "2026-12-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-141",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.221316,
+          16.013373
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 141",
+        "category": "ngap",
+        "status": "da-xong",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-11-22"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-142",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.227142,
+          16.009068
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 142",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-12-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-143",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.23879,
+          16.046997
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 143",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Mỹ An",
+        "reportedAt": "2026-10-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-144",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.240915,
+          16.044448
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 144",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Mỹ An",
+        "reportedAt": "2026-11-15"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-145",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.218479,
+          16.014242
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 145",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-10-15"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-146",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.188546,
+          16.069213
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 146",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-11-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-147",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.236558,
+          16.066979
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 147",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "An Hải",
+        "reportedAt": "2026-11-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-148",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.239946,
+          16.047941
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 148",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Mỹ An",
+        "reportedAt": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-149",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.14449,
+          16.064193
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 149",
+        "category": "ngap",
+        "status": "da-xong",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-12-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-150",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.158159,
+          16.069513
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 150",
+        "category": "den-hong",
+        "status": "moi",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-11-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-151",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.220987,
+          16.063879
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 151",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Hải Châu",
+        "reportedAt": "2026-10-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-152",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.15456,
+          16.067708
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 152",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-11-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-153",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.188064,
+          16.061553
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 153",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-12-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-154",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.239545,
+          16.068768
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 154",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "An Hải",
+        "reportedAt": "2026-11-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-155",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.185994,
+          16.06527
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 155",
+        "category": "ngap",
+        "status": "da-xong",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-10-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-156",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.225508,
+          16.005331
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 156",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-10-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-157",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.237191,
+          16.043881
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 157",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "Mỹ An",
+        "reportedAt": "2026-10-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-158",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.211862,
+          16.059264
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 158",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Hải Châu",
+        "reportedAt": "2026-10-09"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-159",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.218266,
+          16.064113
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 159",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "Hải Châu",
+        "reportedAt": "2026-11-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-160",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.187239,
+          16.070013
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 160",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-10-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-161",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.184641,
+          16.070233
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 161",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-12-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-162",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.232541,
+          16.068345
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 162",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "An Hải",
+        "reportedAt": "2026-10-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-163",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.153869,
+          16.069978
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 163",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-11-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-164",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.224766,
+          16.011198
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 164",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-10-08"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-165",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.145123,
+          16.065458
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 165",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-11-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-166",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.238717,
+          16.042521
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 166",
+        "category": "ngap",
+        "status": "da-xong",
+        "area": "Mỹ An",
+        "reportedAt": "2026-11-25"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-167",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.189411,
+          16.066439
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 167",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-11-25"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-168",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.189068,
+          16.070243
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 168",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-11-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-169",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.241092,
+          16.069606
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 169",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "An Hải",
+        "reportedAt": "2026-12-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-170",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.187286,
+          16.063995
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 170",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-10-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-171",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.218309,
+          16.008536
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 171",
+        "category": "o-ga",
+        "status": "dang-xu-ly",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-10-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-172",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.238594,
+          16.042215
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 172",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Mỹ An",
+        "reportedAt": "2026-10-08"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-173",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.186371,
+          16.064882
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 173",
+        "category": "ngap",
+        "status": "da-xong",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-10-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-174",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.221232,
+          16.012037
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 174",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-12-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-175",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.184307,
+          16.062084
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 175",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-10-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-176",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.18431,
+          16.066145
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 176",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-11-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-177",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.21913,
+          16.055724
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 177",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Hải Châu",
+        "reportedAt": "2026-10-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-178",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.147244,
+          16.069866
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 178",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-11-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-179",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.213818,
+          16.05812
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 179",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Hải Châu",
+        "reportedAt": "2026-10-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-180",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.239558,
+          16.047761
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 180",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Mỹ An",
+        "reportedAt": "2026-10-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-181",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.144914,
+          16.067427
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 181",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-10-24"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-182",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.219951,
+          16.064534
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 182",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "Hải Châu",
+        "reportedAt": "2026-10-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-183",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.214756,
+          16.059586
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 183",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Hải Châu",
+        "reportedAt": "2026-12-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-184",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.22079,
+          16.00842
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 184",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-11-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-185",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.221468,
+          16.063812
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 185",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Hải Châu",
+        "reportedAt": "2026-11-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-186",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.157695,
+          16.070416
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 186",
+        "category": "den-hong",
+        "status": "moi",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-11-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-187",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.239699,
+          16.066795
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 187",
+        "category": "den-hong",
+        "status": "da-xong",
+        "area": "An Hải",
+        "reportedAt": "2026-12-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-188",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.215506,
+          16.053794
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 188",
+        "category": "den-hong",
+        "status": "dang-xu-ly",
+        "area": "Hải Châu",
+        "reportedAt": "2026-12-09"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-189",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.155146,
+          16.06374
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 189",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-12-09"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-190",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.187022,
+          16.067059
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 190",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-12-08"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-191",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.241851,
+          16.048917
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 191",
+        "category": "ngap",
+        "status": "moi",
+        "area": "Mỹ An",
+        "reportedAt": "2026-12-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-192",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.18266,
+          16.064041
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 192",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-10-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-193",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.183173,
+          16.064408
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 193",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-11-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-194",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.152272,
+          16.059707
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 194",
+        "category": "ngap",
+        "status": "dang-xu-ly",
+        "area": "Hòa Khánh",
+        "reportedAt": "2026-12-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-195",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.21574,
+          16.054774
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 195",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "Hải Châu",
+        "reportedAt": "2026-11-25"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-196",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.219877,
+          16.061087
+        ]
+      },
+      "properties": {
+        "name": "Ngập nước 196",
+        "category": "ngap",
+        "status": "da-xong",
+        "area": "Hải Châu",
+        "reportedAt": "2026-11-24"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-197",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.186308,
+          16.070813
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 197",
+        "category": "o-ga",
+        "status": "da-xong",
+        "area": "Thanh Khê",
+        "reportedAt": "2026-11-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-198",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.218824,
+          16.010382
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 198",
+        "category": "den-hong",
+        "status": "moi",
+        "area": "Hòa Xuân",
+        "reportedAt": "2026-12-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-199",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.239563,
+          16.070156
+        ]
+      },
+      "properties": {
+        "name": "Ổ gà 199",
+        "category": "o-ga",
+        "status": "moi",
+        "area": "An Hải",
+        "reportedAt": "2026-10-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "report-200",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.239168,
+          16.067743
+        ]
+      },
+      "properties": {
+        "name": "Đèn đường hỏng 200",
+        "category": "den-hong",
+        "status": "moi",
+        "area": "An Hải",
+        "reportedAt": "2026-12-10"
+      }
+    }
+  ]
+}
